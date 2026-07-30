@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sports Portfolio | Rahma Raihana</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700;1,800&amp;family=Manrope:wght@400;500;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-container": "#ffc110",
+                    "surface-tint": "#175ead",
+                    "surface-dim": "#d4dbdd",
+                    "secondary": "#006a62",
+                    "on-tertiary-fixed-variant": "#5b4300",
+                    "on-tertiary-fixed": "#261a00",
+                    "on-surface": "#161d1f",
+                    "inverse-surface": "#2b3234",
+                    "tertiary-fixed": "#ffdf9e",
+                    "on-primary-fixed-variant": "#004689",
+                    "warm-shadow": "#4A3A35",
+                    "surface-container-highest": "#dde4e6",
+                    "surface-off-white": "#F8F9FA",
+                    "tertiary-fixed-dim": "#fabd00",
+                    "secondary-container": "#57fae9",
+                    "primary-container": "#0055a4",
+                    "inverse-primary": "#a8c8ff",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed": "#00201d",
+                    "inverse-on-surface": "#ebf2f4",
+                    "background": "#f4fafd",
+                    "tertiary-container": "#6e5100",
+                    "tertiary": "#513b00",
+                    "primary-fixed-dim": "#a8c8ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#005049",
+                    "achievement-gold": "#FFC107",
+                    "primary": "#003e7a",
+                    "surface-container": "#e8eff1",
+                    "on-primary": "#ffffff",
+                    "on-primary-container": "#afccff",
+                    "on-error-container": "#93000a",
+                    "surface": "#f4fafd",
+                    "outline": "#727783",
+                    "outline-variant": "#c2c6d3",
+                    "on-secondary-container": "#007168",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#424751",
+                    "surface-container-low": "#eef5f7",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#f4fafd",
+                    "secondary-fixed-dim": "#2addcd",
+                    "surface-variant": "#dde4e6",
+                    "primary-fixed": "#d5e3ff",
+                    "on-background": "#161d1f",
+                    "surface-container-high": "#e2e9ec",
+                    "secondary-fixed": "#57fae9",
+                    "energy-teal": "#00D1C1",
+                    "on-error": "#ffffff",
+                    "stella-blue": "#0055A4",
+                    "on-primary-fixed": "#001b3c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "stack-lg": "32px",
+                    "unit": "4px",
+                    "margin-desktop": "80px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Anybody"],
+                    "body-md": ["Manrope"],
+                    "label-code": ["JetBrains Mono"],
+                    "body-lg": ["Manrope"],
+                    "caption-caps": ["Manrope"],
+                    "display-hero": ["Anybody"],
+                    "section-title": ["Anybody"],
+                    "headline-lg-mobile": ["Anybody"]
+            },
+            "fontSize": {
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-code": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "caption-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "display-hero": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "section-title": ["24px", {"lineHeight": "1.3", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .italic-force { font-style: italic; }
+        .asymmetric-clip { clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%); }
+        .hero-gradient { background: linear-gradient(135deg, rgba(0,85,164,0.1) 0%, rgba(0,209,193,0.05) 100%); }
+        .shadow-warm-hover:hover {
+            box-shadow: 0 10px 25px -5px rgba(74, 58, 53, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden pb-24 md:pb-0">
+<!-- TopAppBar Navigation -->
+<nav class="fixed top-0 z-50 flex justify-between items-center px-margin-mobile h-16 w-full bg-background dark:bg-on-background">
+<div class="flex items-center gap-stack-sm">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of Rahma Raihana, a young female student-athlete with an energetic expression, set against a clean, minimalist studio background with soft lighting. The visual style is crisp and editorial, reflecting an athletic-professional persona with a focus on high-contrast and professional clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcy9zdXhFoMKVwCGqgE1czTnkpK4HTuKlqs3iqKI9uPctAvRLo0CJXghAbtWsyb-guoCll252hbge-8zpJzs-i_qJ1H6LP_0nwNU_VyFAl-hmUB9SO245zC7sCRr2yN6aRHbqL18440ysuvdvsAXnf6ycdQktEreIB_BRG3lBSv9TZqNkNpnldVqYAQwldMfCTVrn23wKWwWtGWfTbvC1tpIkdbBSsK2LGJtpfSDA299rsdTlpuffmSw"/>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile italic font-bold text-stella-blue dark:text-primary-fixed">Rahma Raihana</h1>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-stella-blue dark:text-primary-fixed" style="font-size: 28px;">sports_soccer</span>
+</div>
+</nav>
+<main class="mt-16 px-margin-mobile md:px-margin-desktop">
+<!-- Hero Section -->
+<section class="py-stack-lg relative overflow-hidden">
+<div class="absolute -right-24 -top-12 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[320px] text-stella-blue italic-force">emoji_events</span>
+</div>
+<div class="relative z-10 max-w-4xl">
+<p class="font-caption-caps text-caption-caps text-stella-blue mb-2 tracking-widest">INTERNATIONAL CAREER</p>
+<h2 class="font-display-hero text-headline-lg-mobile md:text-display-hero italic italic-force mb-stack-md leading-tight">
+                    DOMINATING THE <br/> <span class="text-stella-blue">FUTSAL COURT.</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                    Representing excellence across continents. A collection of trophies, achievements, and competitive milestones that define a professional athletic journey.
+                </p>
+</div>
+</section>
+<!-- Stats Grid -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-gutter mb-section-gap">
+<div class="bg-surface-container-low p-stack-md rounded-lg border-b-4 border-energy-teal">
+<h3 class="font-display-hero text-[40px] text-stella-blue leading-none mb-1">12</h3>
+<p class="font-caption-caps text-caption-caps">INTERNATIONAL CAPS</p>
+</div>
+<div class="bg-surface-container-low p-stack-md rounded-lg border-b-4 border-energy-teal">
+<h3 class="font-display-hero text-[40px] text-stella-blue leading-none mb-1">05</h3>
+<p class="font-caption-caps text-caption-caps">GOLD MEDALS</p>
+</div>
+<div class="bg-surface-container-low p-stack-md rounded-lg border-b-4 border-energy-teal">
+<h3 class="font-display-hero text-[40px] text-stella-blue leading-none mb-1">03</h3>
+<p class="font-caption-caps text-caption-caps">MVP AWARDS</p>
+</div>
+<div class="bg-surface-container-low p-stack-md rounded-lg border-b-4 border-energy-teal">
+<h3 class="font-display-hero text-[40px] text-stella-blue leading-none mb-1">08</h3>
+<p class="font-caption-caps text-caption-caps">LEAGUE TITLES</p>
+</div>
+</section>
+<!-- Achievements Bento Grid -->
+<section class="mb-section-gap">
+<div class="flex items-center justify-between mb-stack-lg">
+<h2 class="font-section-title text-section-title italic italic-force uppercase tracking-tighter">Major Achievements</h2>
+<div class="h-1 flex-grow mx-8 bg-surface-container-highest"></div>
+<span class="font-label-code text-label-code text-outline italic-force">EST. 2018</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Main Feature Card -->
+<div class="md:col-span-8 group cursor-pointer overflow-hidden rounded-lg bg-surface-container-lowest shadow-warm-hover transition-all duration-300 relative">
+<div class="h-[400px] w-full relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A cinematic shot of a futsal gold trophy standing proudly on a polished court under dramatic stadium spotlights. The atmosphere is energetic and triumphant, with a slight motion blur of a cheering crowd in the background. The lighting is high-contrast with deep blues and brilliant energy-teal highlights, maintaining a professional yet athletic aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD63zMiwzb_iVjR2q-MFPWHrt5admZPgwfUoedUi24Haz1tgrGx81cLhDwXKXmFPXhArI7wc6pn8aKdNjOYXB4H6_NwJRUToJ-9Xi7GNYKTmFuqLlj4ay_Ct7o9P73GvLcTfY2HgdIBhuz0IGtCGHGwukyKR7x1tinyxQX2hv7PL4xtzsyxlklI8x_hHTnvoLUd0ufO9ey7wcYlt43Nd6nbbS3ssBos9Fxhb59iXpyz5Z-qUtNye3v7rg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+</div>
+<div class="absolute bottom-0 left-0 p-stack-lg text-white">
+<div class="flex items-center gap-2 mb-2">
+<span class="bg-achievement-gold text-on-tertiary-fixed px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase">Champion</span>
+<span class="font-label-code text-label-code opacity-80">2023 | Tokyo, Japan</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg italic italic-force leading-tight mb-2 uppercase">ASEAN University Games Gold Medalist</h3>
+<p class="text-white/80 max-w-lg">Led the national collegiate team to an undefeated streak, securing the championship against regional powerhouses.</p>
+</div>
+</div>
+<!-- Secondary Card 1 -->
+<div class="md:col-span-4 bg-surface-container-lowest p-stack-lg rounded-lg shadow-warm-hover border-b-2 border-energy-teal flex flex-col transition-all duration-300">
+<div class="mb-stack-lg">
+<span class="material-symbols-outlined text-stella-blue text-[48px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+<div class="mt-auto">
+<span class="font-label-code text-label-code text-outline uppercase">Award Winner</span>
+<h3 class="font-headline-lg text-section-title italic italic-force mb-2 uppercase">Best Pivot Award</h3>
+<p class="text-on-surface-variant font-body-md">Recognized for exceptional ball control and striking precision during the 2022 Continental Series.</p>
+</div>
+</div>
+<!-- Small Card 1 -->
+<div class="md:col-span-4 bg-stella-blue text-white p-stack-lg rounded-lg shadow-warm-hover relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-20 transform translate-x-4 -translate-y-4 group-hover:translate-x-2 group-hover:-translate-y-2 transition-transform">
+<span class="material-symbols-outlined text-[100px]">language</span>
+</div>
+<div class="relative z-10">
+<h4 class="font-headline-lg text-section-title italic italic-force mb-2">Global Tour 2021</h4>
+<p class="text-white/80">35 Appearances across 12 countries in the International Invitational Circuit.</p>
+</div>
+</div>
+<!-- Small Card 2 - Glassmorphism style -->
+<div class="md:col-span-4 bg-surface-off-white/50 backdrop-blur-md p-stack-lg rounded-lg border border-outline-variant shadow-warm-hover group">
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-code text-label-code text-stella-blue italic-force">REGIONAL</span>
+<span class="material-symbols-outlined text-energy-teal">military_tech</span>
+</div>
+<h4 class="font-headline-lg text-section-title italic italic-force mb-2 uppercase">National Premier League</h4>
+<p class="text-on-surface-variant">Top Scorer for 2 consecutive seasons with 24 goals in 15 matches.</p>
+</div>
+<!-- Secondary Card 2 -->
+<div class="md:col-span-4 group overflow-hidden rounded-lg relative aspect-video md:aspect-auto">
+<img class="w-full h-full object-cover" data-alt="A dynamic close-up of high-performance athletic shoes making contact with a futsal ball on an indoor court, with blue and teal motion light trails accentuating the speed. The shot captures the grit and intensity of professional sports. Minimalist yet high-impact visuals with a clean light-mode atmosphere in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzY7Y5EyMAMStVyWBUxmWdHftFvaOjkJ7HYJrUbG1ICtb_yTDStpxVAwlXUOfeKqHzNWNs6rGJIYqqALtgYSSuVeaRsS2eWreeUjDFnJD6E3RWzw6cWSrWSKb7nlEqrD__0xvJtjeHPuB5W_9v5vaB8DVX8-9JCRox1CMLY_mPR_TA3U_aom43bG4dchd5T90kbwFHXNGt9FlLawD2aL0LidR6gAKERfoKiWlIyR79HGBhfX1d144ddg"/>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+<div class="text-center p-4">
+<h4 class="text-white font-display-hero text-[32px] italic italic-force leading-tight">THE ACADEMIC ATHLETE</h4>
+<div class="w-12 h-1 bg-energy-teal mx-auto mt-2"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Timeline Section -->
+<section class="mb-section-gap max-w-5xl mx-auto">
+<h2 class="font-section-title text-section-title italic italic-force mb-stack-lg uppercase text-center">Career Timeline</h2>
+<div class="relative">
+<!-- Vertical Line -->
+<div class="absolute left-1/2 transform -translate-x-1/2 w-0.5 h-full bg-stella-blue opacity-20"></div>
+<!-- Timeline items -->
+<div class="space-y-stack-lg">
+<!-- Item 1 -->
+<div class="relative flex items-center justify-between w-full">
+<div class="w-5/12 text-right pr-stack-lg">
+<h4 class="font-headline-lg text-[18px] text-stella-blue italic italic-force uppercase">International Call-up</h4>
+<p class="text-on-surface-variant text-sm">Selected for the National Senior Squad for the first time.</p>
+</div>
+<div class="z-10 w-4 h-4 bg-stella-blue rounded-full ring-4 ring-background border-2 border-white"></div>
+<div class="w-5/12 pl-stack-lg">
+<span class="font-label-code text-label-code bg-surface-container-high px-2 py-1 rounded">2023</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="relative flex items-center justify-between w-full">
+<div class="w-5/12 text-right pr-stack-lg">
+<span class="font-label-code text-label-code bg-surface-container-high px-2 py-1 rounded">2021</span>
+</div>
+<div class="z-10 w-4 h-4 bg-tertiary-fixed-dim rounded-full ring-4 ring-tertiary-fixed border-2 border-white shadow-[0_0_15px_rgba(250,189,0,0.5)]"></div>
+<div class="w-5/12 pl-stack-lg">
+<h4 class="font-headline-lg text-[18px] text-tertiary italic italic-force uppercase">Scholastic Athlete Award</h4>
+<p class="text-on-surface-variant text-sm">Highest GPA among varsity athletes nationwide.</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="relative flex items-center justify-between w-full">
+<div class="w-5/12 text-right pr-stack-lg">
+<h4 class="font-headline-lg text-[18px] text-stella-blue italic italic-force uppercase">Regional Cup Debut</h4>
+<p class="text-on-surface-variant text-sm">Made professional debut in the Jakarta City Cup.</p>
+</div>
+<div class="z-10 w-4 h-4 bg-stella-blue rounded-full ring-4 ring-background border-2 border-white"></div>
+<div class="w-5/12 pl-stack-lg">
+<span class="font-label-code text-label-code bg-surface-container-high px-2 py-1 rounded">2019</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA / Footer -->
+<section class="mb-section-gap bg-surface-container-highest p-stack-lg md:p-section-gap rounded-lg flex flex-col md:flex-row items-center justify-between gap-stack-lg">
+<div class="text-center md:text-left">
+<h2 class="font-display-hero text-headline-lg-mobile md:text-headline-lg italic italic-force mb-2">READY FOR THE NEXT <span class="text-stella-blue">CHALLENGE?</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Looking for partnerships, scouting, or professional collaborations.</p>
+</div>
+<button class="bg-stella-blue text-white font-headline-lg text-body-lg italic italic-force px-8 py-4 rounded-lg flex items-center gap-2 hover:bg-primary transition-all active:scale-95">
+                GET IN TOUCH <span class="material-symbols-outlined">send</span>
+</button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-2 pt-2 bg-surface-container dark:bg-inverse-surface shadow-md dark:shadow-none">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant p-2 hover:text-stella-blue dark:hover:text-energy-teal" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-caption-caps text-caption-caps">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant p-2 hover:text-stella-blue dark:hover:text-energy-teal" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-caption-caps text-caption-caps">About</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary text-on-primary-container dark:text-on-primary rounded-xl p-2 scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">emoji_events</span>
+<span class="font-caption-caps text-caption-caps">Sports</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant p-2 hover:text-stella-blue dark:hover:text-energy-teal" href="#">
+<span class="material-symbols-outlined">school</span>
+<span class="font-caption-caps text-caption-caps">School</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant p-2 hover:text-stella-blue dark:hover:text-energy-teal" href="#">
+<span class="material-symbols-outlined">terminal</span>
+<span class="font-caption-caps text-caption-caps">Lab</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions for hovering over grid items
+        document.querySelectorAll('.shadow-warm-hover').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0px)';
+            });
+        });
+    </script>
+</body></html>
